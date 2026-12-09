@@ -1,1 +1,1 @@
-V8 - Real temple photo as mukappu. Upload all files + assets/mukappu.jpg. Full Data 58 records included.
+V9 - PHOTO EMBEDDED INSIDE index.html. No need to upload assets folder separately. Just upload index.html + data.json + script.js + style.css. Photo will show automatically even if assets folder is missed.
