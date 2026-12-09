@@ -46,4 +46,4 @@ function updateCount(){let el=document.getElementById('dataCount');if(el)el.text
 render();
 
 // Auto load shared data.json from GitHub on first load
-(async()=>{try{if(!localStorage.getItem('vairavar_accounts') || localStorage.getItem('vairavar_accounts')==='[]'){let r=await fetch('data.json?t='+Date.now());if(r.ok){let d=await r.json();if(d.accounts && d.accounts.length>entries.length){entries=d.accounts;donors=d.donors||[];members=d.members||[];poojas=d.poojas||poojas;specials=d.specials||specials;saveAll();}}}}catch(e){}})();
+(async()=>{try{if(!localStorage.getItem('vairavar_accounts') || localStorage.getItem('vairavar_accounts')==='[]'){let r=await fetch('data.json?t='+Date.now());if(r.ok){let d=await r.json();if(d.accounts && d.accounts.length>=0 && d.accounts.length>0){entries=d.accounts;donors=d.donors||[];members=d.members||[];poojas=d.poojas||poojas;specials=d.specials||specials;saveAll();}}}}catch(e){}})();

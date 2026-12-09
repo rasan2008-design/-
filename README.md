@@ -1,1 +1,1 @@
-V4 PHONE FIX: Phone-il Download block aagum. Adhanal Data-vai Kaattu + Copy Data button serthirukku. Copy panni GitHub-il Paste pannanum.
+V8 - Real temple photo as mukappu. Upload all files + assets/mukappu.jpg. Full Data 58 records included.
