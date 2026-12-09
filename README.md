@@ -1,19 +1,12 @@
-# Saudaivairavar Temple Website - GitHub Pages
-Temple: Sayudai Gnana Vairavar Alayam, Maviddapuram
-Domain (display): www.saudaivairavar.com
+# V2 - Shared Data Fix for GitHub Pages
+PROBLEM: GitHub Pages has NO server. Data entered on one phone stays only on that phone (localStorage).
+SOLUTION in V2: Shared file data.json
 
-## How to publish on GitHub Pages (Free)
-1. Go to github.com -> New Repository -> name: saudaivairavar (public)
-2. Upload ALL files from this ZIP (index.html, style.css, script.js, assets/, .nojekyll)
-3. Repo Settings -> Pages -> Branch: main, Folder: / (root) -> Save
-4. Your site will be live at: https://YOUR-USERNAME.github.io/saudaivairavar/
+HOW TO MAKE DATA VISIBLE TO EVERYONE:
+1. Open site, Admin Login (admin / vairavar123)
+2. Enter Donors / Members / Poojas / Accounts
+3. Click [Data Download (GitHub-ல் போட)] -> data.json downloads
+4. Go to GitHub Repo -> click data.json -> pencil (Edit) or Upload -> replace with new data.json -> Commit
+5. Wait 1 min, Refresh site on any phone -> Click [புது Data-வை காட்டு] -> Everyone sees same data!
 
-## Admin Login
-Username: admin | Password: vairavar123
-Admin can edit Donors, Members, Pooja Timings, Special Poojas, Accounts.
-Visitors can only view.
-
-## Notes
-- GitHub Pages has no server database, so data saves in browser (localStorage). Each device/browser keeps its own copy.
-- For shared data across devices, keep using the Meta AI app version.
-- Excel Export: Accounts -> Excel Export -> Copy All -> Paste in Excel.
+For TRUE live shared database (no manual upload), use the Meta AI App version - it has shared database.
