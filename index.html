@@ -28,7 +28,20 @@
 .hero-right .place{font-size:17px}
 .webbtn{display:inline-block;background:#3a1a12;border:1px solid #f5d76e;color:#fff;padding:8px 16px;border-radius:20px;text-decoration:none;width:fit-content}
 @media(max-width:700px){.hero-shot{flex-direction:column}.hero-left img{min-height:320px;height:320px}.hero-right h1{font-size:40px}}
-</style><style>.heroImg{position:relative;overflow:hidden;padding:0!important}</style><style>.hero-left img{width:100%!important;height:100%!important;object-fit:cover!important;display:block!important;min-height:420px}.hero-shot{display:flex!important}.hero-left{flex:1.25!important}</style></head>
+</style>
+<style>
+/* V20 Font Color Fix - ellam thelivaka theriyanum */
+#thiruvizha, #thiruvizha p, #thiruvizha h2, #thiruvizha h3, #thiruvizha div, #thiruvizha span, #thiruvizha button { color:#4a0000 !important; }
+#festivalBtns button { color:#4a0000 !important; background:#ffcc33 !important; }
+#festivalBtns button span { color:#4a0000 !important; }
+#thiruvizha .adminOnly, #thiruvizha .adminOnly p, #thiruvizha .adminOnly h3 { color:#4a0000 !important; }
+.card h2, .card h3, .card p, .card div, .card span, .card b { color:#2b1410; }
+.card h2 { color:#7a1f1f !important; }
+.menu a { color:#4a0000 !important; }
+button { color:#4a0000; }
+input, select, textarea { color:#000 !important; background:#fff !important; }
+</style>
+<style>.heroImg{position:relative;overflow:hidden;padding:0!important}</style><style>.hero-left img{width:100%!important;height:100%!important;object-fit:cover!important;display:block!important;min-height:420px}.hero-shot{display:flex!important}.hero-left{flex:1.25!important}</style></head>
 <body>
 <header class="topbar"><div class="wrap"><div class="brand"><div class="om">🕉️</div><div><h1>சாயுடை ஞான வைரவர் ஆலயம்</h1><p>மாவிட்டபுரம் • www.saudaivairavar.com</p></div></div><button onclick="showAdmin()" class="adminBtn">🔐 Admin Login</button></div></header>
 <nav class="menu"><div class="wrap"><a href="#home">முகப்பு</a><a href="#history">வரலாறு</a><a href="#pooja">பூஜை நேரம்</a><a href="#thiruvizha">🎪 திருவிழாக்கள்</a><a href="#donors">நன்கொடையாளர்கள்</a><a href="#members">நிர்வாகம்</a><a href="#accounts">வரவு செலவு</a><a href="#contact">தொடர்பு</a></div></nav>
@@ -39,11 +52,11 @@
 
 <section id="thiruvizha" class="card"><h2>🎪 திருவிழாக்கள்</h2><p style="color:#666">திருவிழாவை அழுத்தினால் அதன் உபயகாரர்கள் விபரம் வரும்.</p>
 <div id="festivalBtns" style="display:flex;flex-direction:column;gap:10px;margin-top:12px">
-<button onclick="showFestival('alangara')" style="text-align:left;padding:14px;border-radius:10px;border:1px solid #7a1f1f;background:#fff3d6;font-size:16px;font-weight:700;cursor:pointer">1. 🎪 வருடாந்த அலங்கார உற்சவம் <span style="float:right">▼</span></button>
+<button onclick="showFestival('alangara')" style="text-align:left;padding:14px;border-radius:10px;border:1px solid #7a1f1f;background:#ffcc33;color:#4a0000 !important;font-size:17px;font-weight:800;cursor:pointer">1. 🎪 வருடாந்த அலங்கார உற்சவம் <span style="float:right">▼</span></button>
 <div id="fest-alangara" style="display:none;border:1px solid #ddd;border-radius:10px;padding:12px"></div>
-<button onclick="showFestival('saraswathi')" style="text-align:left;padding:14px;border-radius:10px;border:1px solid #7a1f1f;background:#fff3d6;font-size:16px;font-weight:700;cursor:pointer">2. 📚 சரஸ்வதி பூசை உற்சவம் <span style="float:right">▼</span></button>
+<button onclick="showFestival('saraswathi')" style="text-align:left;padding:14px;border-radius:10px;border:1px solid #7a1f1f;background:#ffcc33;color:#4a0000 !important;font-size:17px;font-weight:800;cursor:pointer">2. 📚 சரஸ்வதி பூசை உற்சவம் <span style="float:right">▼</span></button>
 <div id="fest-saraswathi" style="display:none;border:1px solid #ddd;border-radius:10px;padding:12px"></div>
-<button onclick="showFestival('thiruvembavai')" style="text-align:left;padding:14px;border-radius:10px;border:1px solid #7a1f1f;background:#fff3d6;font-size:16px;font-weight:700;cursor:pointer">3. 🌙 திருவெண்பாவை உற்சவம் <span style="float:right">▼</span></button>
+<button onclick="showFestival('thiruvembavai')" style="text-align:left;padding:14px;border-radius:10px;border:1px solid #7a1f1f;background:#ffcc33;color:#4a0000 !important;font-size:17px;font-weight:800;cursor:pointer">3. 🌙 திருவெண்பாவை உற்சவம் <span style="float:right">▼</span></button>
 <div id="fest-thiruvembavai" style="display:none;border:1px solid #ddd;border-radius:10px;padding:12px"></div>
 </div></section>
 <section id="donors" class="card"><h2>❤️ நன்கொடையாளர்கள்</h2><div id="donorList"></div><div class="adminOnly"><input id="donorName" placeholder="நன்கொடையாளர் பெயர்"><input id="donorAmt" placeholder="தொகை"><button onclick="addDonor()">+ சேர்</button></div></section>
